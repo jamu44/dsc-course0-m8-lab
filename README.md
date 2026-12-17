@@ -21,7 +21,7 @@ NTSB aviation accident data, 1948–2023 ([data/AviationData.csv](data/AviationD
 |**Category Filter** | Retained only verified airplanes (`Aircraft.Category`) | 22901 |
 |**Build Type Filter** | Excluded amateur-built aircraft to focus on commercial/professional builds | 19937 |
 
-The clean data is saved in `data/cleaned_aviation.csv`(16539 rows, 30 columns)
+The clean data is saved in `data/aviation_cleaned.csv`(16539 rows, 30 columns)
 
 ## Data Analysis
 **Notebook:** [`Aviation_Accidents_Data_Analysis.ipynb`](Aviation_Accidents_Data_Analysis.ipynb)
